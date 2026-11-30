@@ -14,7 +14,7 @@ Two deliverables, one model core:
 > continuous VA in [-1, 1], never the 7 discrete "basic emotions" (an optional
 > coarse readout may be derived from VA *for display only*).
 
-## v2: "Two Axes, One Guarantee" (current paper)
+## v2: "Joint Conformal Prediction for Valence–Arousal Estimation" (current paper)
 
 **Paper:** `paper_v2/` · **Live demo:** https://va-uncertainty-demo.vercel.app ·
 **Every result, per seed and per expression:** https://va-uncertainty-demo.vercel.app/results/

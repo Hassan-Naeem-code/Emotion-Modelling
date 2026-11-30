@@ -54,6 +54,8 @@
 8. **Framing.** Introduction and abstract now lead with the general point
    (marginal conformal guarantees mislead for multi-output targets and for
    groups missing from calibration), with VA estimation as the test case.
+   The title is now "Joint Conformal Prediction for Valence–Arousal
+   Estimation" (previously "Two Axes, One Guarantee: ... and Where It Breaks").
 
 9. **Claims revised** to match the new evidence; limitations rewritten. All new
    tables are computed from released predictions without a GPU, with tests.
